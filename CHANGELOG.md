@@ -1,3 +1,10 @@
+## [5.4.11](https://github.com/podium-lib/layout/compare/v5.4.10...v5.4.11) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @podium/client to v5.4.19 ([#604](https://github.com/podium-lib/layout/issues/604)) ([0edd885](https://github.com/podium-lib/layout/commit/0edd885acdf9e03244f381fb3b106d258477b67e))
+
 ## [5.4.10](https://github.com/podium-lib/layout/compare/v5.4.9...v5.4.10) (2026-10-19)
 
 
